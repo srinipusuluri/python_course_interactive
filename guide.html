@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PyPath — Product Guide</title>
+<meta name="description" content="What the PyPath package contains, how to install it, and how to use every feature: three Python courses, 203 lectures, slide decks, labs, in-page Python console and Colab.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23306998'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='bold' fill='%23ffd43b' text-anchor='middle'%3EPy%3C/text%3E%3C/svg%3E">
+<style>
+  .doc { max-width: 78ch; margin: 0 auto; padding: 40px 22px 90px; }
+  .doc h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -0.03em; margin: 6px 0 10px; }
+  .doc .lede { color: var(--ink-2); font-size: 1.02rem; }
+  .doc h2 {
+    font-size: 1.32rem; letter-spacing: -0.02em; margin: 46px 0 12px;
+    padding-top: 22px; border-top: 1px solid var(--line);
+  }
+  .doc h3 { font-size: 1.02rem; margin: 26px 0 8px; }
+  .doc p, .doc li { color: var(--ink-2); line-height: 1.65; }
+  .doc ul, .doc ol { padding-left: 22px; }
+  .doc li { margin: 5px 0; }
+  .doc strong { color: var(--ink); }
+  .doc code {
+    font-family: var(--mono); font-size: 0.86em;
+    background: rgba(255, 255, 255, 0.06); border: 1px solid var(--line);
+    padding: 1px 5px; border-radius: 5px; color: var(--py-yellow);
+  }
+  .doc pre {
+    background: #0a0f1e; border: 1px solid var(--line); border-radius: 12px;
+    padding: 14px 16px; overflow-x: auto; margin: 12px 0;
+  }
+  .doc pre code { background: none; border: 0; padding: 0; color: #d7e2ff; font-size: 0.84rem; }
+  .doc table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.9rem; }
+  .doc th, .doc td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .doc th { color: var(--ink); font-weight: 600; }
+  .doc td { color: var(--ink-2); }
+  .doc .note {
+    border-left: 3px solid var(--accent); background: rgba(255, 212, 59, 0.07);
+    padding: 12px 16px; border-radius: 0 10px 10px 0; margin: 16px 0;
+  }
+  .doc .note p { margin: 0; }
+  .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 8px; }
+  .toc a {
+    font-size: 0.78rem; padding: 5px 10px; border-radius: 999px;
+    border: 1px solid var(--line-strong); color: var(--ink-2); text-decoration: none;
+  }
+  .toc a:hover { color: var(--ink); border-color: var(--accent); }
+  .doc .back { display: inline-flex; align-items: center; gap: 6px; margin-top: 40px; color: var(--accent); text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">Py</span>
+      <span>PyPath<small>Product guide</small></span>
+    </a>
+    <nav class="header-nav" aria-label="Main">
+      <a href="index.html#roadmap">Roadmap</a>
+      <a href="index.html#curriculum">Curriculum</a>
+      <a href="index.html#resources">Resources</a>
+      <a href="guide.html" aria-current="page">Guide</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" aria-label="Switch to light theme" title="Toggle theme" style="margin-left:auto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="doc">
+  <span class="eyebrow">Product guide · v1.0</span>
+  <h1>PyPath — the full Python series</h1>
+  <p class="lede">
+    Three courses, 25 sections and 203 lectures in one portal: watch the lesson, play its
+    slides, then finish the lab — with a Python console that runs your code in the page.
+  </p>
+
+  <div class="toc">
+    <a href="#what">What it is</a>
+    <a href="#inside">What's in the box</a>
+    <a href="#install">Install</a>
+    <a href="#run">Run it</a>
+    <a href="#use">Using the portal</a>
+    <a href="#labs">Labs and code</a>
+    <a href="#files">Decks, PDFs and files</a>
+    <a href="#publish">Publish online</a>
+    <a href="#fix">If something is wrong</a>
+    <a href="#channel">The channel</a>
+    <a href="#rights">Rights and credits</a>
+  </div>
+
+  <h2 id="what">1 · What it is</h2>
+  <p>
+    PyPath is a <strong>course package</strong>: the teaching material of a complete Python
+    programme, plus a small website that puts it in one place. The material is ordinary
+    files — PowerPoint decks, MP4 videos, lab zips, PDF workbooks — and the website is
+    plain HTML, CSS and JavaScript. Nothing needs installing to use it, no account, no
+    database, no build step.
+  </p>
+
+  <table>
+    <tr><th>Course</th><th>Level</th><th>Sections</th><th>Lectures</th><th>Lab exercises</th></tr>
+    <tr><td><strong>1A · Python Basics</strong></td><td>Beginner</td><td>6</td><td>27</td><td>78</td></tr>
+    <tr><td><strong>1B · Python Advanced</strong></td><td>Intermediate to advanced</td><td>11</td><td>95</td><td>282</td></tr>
+    <tr><td><strong>1C · Python AI Projects</strong></td><td>Projects, ML and interview practice</td><td>8</td><td>81</td><td>240</td></tr>
+    <tr><td><strong>Total</strong></td><td></td><td><strong>25</strong></td><td><strong>203</strong></td><td><strong>600</strong></td></tr>
+  </table>
+  <p>
+    About <strong>896 minutes</strong> of lecture video, <strong>1,881 slides</strong>, and a
+    full lab workbook for each course.
+  </p>
+
+  <h2 id="inside">2 · What's in the box</h2>
+  <pre><code>PyPath/
+├── index.html, guide.html    the full portal (with the lecture videos) and this guide
+├── assets/                   style.css, app.js
+├── data/                     lectures.json, sections.json, labs.json, resources.json, slides/*.json
+├── files/                    .pptx decks, lab .zip files, scripts, workbooks (flat, one name per lecture)
+├── media/                    every lecture video (silent + female voice-over)
+├── vendor/                   pdf.js, JSZip, Pyodide loader
+├── api/, tools/              optional local Python runner and the build scripts
+├── docs/                     the published portal (no videos) — GitHub Pages
+├── README.md, INSTALL.md     what the package is, install, publishing steps, credits
+├── Python_Basics_*.pdf/.docx          1A lab workbook and narration scripts
+├── Python_Advanced_*.pdf/.docx        1B lab workbook and narration scripts
+└── AI_Python_Projects_*.pdf/.docx     1C lab workbook and narration scripts</code></pre>
+  <p>
+    Each lecture has the same parts: the silent slide video and the voice-over version
+    (in <code>media/</code>), and in <code>files/</code> the editable <code>.pptx</code>
+    (narration in the speaker notes), the narration script, and the lab zip (sheet, starter
+    file, solution). All are named after the lecture, e.g. <code>S02_L09_if-elif-and-else</code>.
+  </p>
+  <p>
+    <strong>Two builds of the same portal.</strong> <code>docs/</code> is the version to publish
+    — small, no videos, decks carry the content. the package root is the full local build
+    with every video.
+  </p>
+
+  <h2 id="install">3 · Install</h2>
+  <h3>3.1 Unzip</h3>
+  <p>
+    Move the folder anywhere you like — Documents, an external drive, a shared network
+    folder. Keep the folders together; the portal finds its material by relative path.
+    macOS may mark the files as downloaded; that is harmless.
+  </p>
+  <h3>3.2 What you need</h3>
+  <ul>
+    <li><strong>A browser</strong> — Chrome, Edge, Safari or Firefox, up to date. That is the whole requirement.</li>
+    <li><strong>Python 3</strong> — optional. It lets the console run code on your own computer instead of in the browser, and it is needed to re-run the build scripts.</li>
+    <li><strong>Internet</strong> — only for the in-page console (the first run downloads the interpreter), for Google Colab, and for the PDF/Word/zip previews the first time.</li>
+  </ul>
+
+  <h2 id="run">4 · Run it</h2>
+  <p>Open a terminal in the package folder and serve the portal over HTTP:</p>
+  <pre><code>cd PyPath
+python3 -m http.server 8000</code></pre>
+  <p>Then open <code>http://127.0.0.1:8000</code> in your browser.</p>
+  <div class="note">
+    <p><strong>Do not double-click <code>index.html</code>.</strong> The portal loads its data
+    with <code>fetch()</code>, which browsers block for <code>file://</code> pages. You will see
+    “The course index could not be loaded”. Serving it as above takes one command and fixes it.</p>
+  </div>
+  <p>
+    On Windows, run the same command in PowerShell or Command Prompt (use
+    <code>python</code> if <code>python3</code> is not found). To stop the server, press
+    <kbd>Ctrl</kbd>+<kbd>C</kbd>.
+  </p>
+  <h3>4.1 Optional: run code on your own Python</h3>
+  <p>
+    The console works in the browser out of the box. If you would rather run code with the
+    Python installed on your computer — faster, and with any packages you have — start the
+    small helper in a second terminal:
+  </p>
+  <pre><code>python3 tools/runner.py</code></pre>
+  <p>
+    It listens on <code>127.0.0.1:8770</code> and only accepts code from the portal on your own
+    machine. The console badge turns to <strong>Python ready</strong> as soon as it is up.
+  </p>
+
+  <h2 id="use">5 · Using the portal</h2>
+  <h3>The page</h3>
+  <ul>
+    <li><strong>Roadmap</strong> — the three courses, each with its sections, lesson counts and minutes.</li>
+    <li><strong>Curriculum</strong> — every lesson as a card, grouped by course and section. Search by title, topic or code, and filter to lessons with a lab, slides or video.</li>
+    <li><strong>Resources</strong> — the workbook and narration scripts for each course, viewable in the page or downloadable as PDF and Word.</li>
+    <li><strong>Theme</strong> — the sun button switches light and dark. Your choice is remembered.</li>
+  </ul>
+  <h3>A lesson</h3>
+  <p>Click any card to open the viewer. Three tabs:</p>
+  <table>
+    <tr><th>Tab</th><th>What it does</th></tr>
+    <tr><td><strong>Watch</strong></td><td>The lecture video, female voice-over by default. <em>Silent slides</em> switches to the silent version. Below it, the slide deck plays in the page: play/pause, previous/next, slide strip, speaker notes, read-aloud, and a download of the <code>.pptx</code>.</td></tr>
+    <tr><td><strong>Lab</strong></td><td>The Python console, and the lesson's exercises with starter code, expected output and a solution you can reveal.</td></tr>
+    <tr><td><strong>Files</strong></td><td>The <code>.pptx</code>, the lab <code>.zip</code> (lab sheet plus starter and solution files, readable in the page) and the narration script — each with <strong>View</strong>, <strong>Open</strong> in a new tab, and <strong>Download</strong>.</td></tr>
+  </table>
+  <p>
+    <strong>Mark lesson complete</strong> ticks the card; the progress figure at the top and in
+    the footer follows. Progress is stored in your browser, per course, and survives reloads.
+  </p>
+  <p>
+    The arrows at the top of the viewer step through the course you are in — they never jump
+    into another course.
+  </p>
+
+  <h2 id="labs">6 · Labs and code</h2>
+  <p>Every code block carries four buttons:</p>
+  <table>
+    <tr><th>Button</th><th>What it does</th></tr>
+    <tr><td><strong>Run</strong></td><td>Loads the code into the console and runs it, showing output, errors and how long it took.</td></tr>
+    <tr><td><strong>Edit</strong></td><td>Turns the block into an editor you can type in. <kbd>Tab</kbd> indents, <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>Enter</kbd> runs. <strong>Done</strong> puts the block back with your edits kept.</td></tr>
+    <tr><td><strong>Copy</strong></td><td>Copies the code — the edited version if you changed it — to the clipboard.</td></tr>
+    <tr><td><strong>Colab</strong></td><td>Copies the code and opens <code>colab.research.google.com/notebook#create=true</code> in a new tab, so you paste once and run it in Google's environment (useful when a lab needs packages such as <code>numpy</code> or <code>tensorflow</code>).</td></tr>
+  </table>
+  <p>
+    <strong>Open the whole lab in Colab</strong> copies every exercise in the lesson into one
+    Colab notebook.
+  </p>
+  <p>
+    The console has a code editor, a <strong>program input</strong> box (for <code>input()</code>),
+    <strong>Run</strong> and <strong>Clear</strong>, and a state badge: <em>Python ready</em>
+    when the interpreter is up, <em>starting…</em> while it loads, and a plain message if it
+    cannot start. Programs are stopped after 20 seconds.
+  </p>
+  <div class="note">
+    <p>First run of the console downloads the in-page Python interpreter (a few MB) and needs an
+    internet connection. After that it is cached. If you are offline, use <strong>Copy</strong>
+    and a local Python, or the local helper in section 4.1.</p>
+  </div>
+
+  <h2 id="files">7 · Decks, PDFs and files</h2>
+  <ul>
+    <li><strong>Slide decks</strong> play in the Watch tab and open from the Files tab; the download is the real <code>.pptx</code>, editable in PowerPoint, Keynote or LibreOffice, with the narration in the speaker notes.</li>
+    <li><strong>Lab zips</strong> open in the page as a lab sheet plus the starter and solution <code>.py</code> files, each with a Copy button. Download gives you the zip itself.</li>
+    <li><strong>Workbooks and scripts</strong> open in the in-page PDF viewer with zoom; Word versions download for editing.</li>
+    <li><strong>Open</strong> on any file row shows it in a new browser tab, the fastest way to check something outside the portal.</li>
+  </ul>
+
+  <h2 id="publish">8 · Publish online</h2>
+  <p>
+    The <code>docs/</code> folder is a complete static site. Put the package on GitHub and point
+    Pages at it:
+  </p>
+  <ol>
+    <li>Create a public repository and push the package folder.</li>
+    <li><strong>Settings → Pages → Build and deployment</strong>: source <em>Deploy from a branch</em>, branch <code>main</code>, folder <code>/docs</code>. Save.</li>
+    <li>The site appears at <code>https://&lt;your-user&gt;.github.io/&lt;repo&gt;/</code> within a minute or two.</li>
+  </ol>
+  <p>
+    No build step, no server, no keys. In that build the console runs in the visitor's browser
+    (the interpreter downloads on first use) and every code block has its Colab button.
+  </p>
+  <p>
+    To publish the videos as well, serve the package root instead — but it is about 1.7 GB,
+    and GitHub rejects individual files over 100 MB. Host the videos on a platform built for
+    video and keep the site for the decks, labs and links.
+  </p>
+
+  <h2 id="fix">9 · If something is wrong</h2>
+  <table>
+    <tr><th>What you see</th><th>What to do</th></tr>
+    <tr><td>“The course index could not be loaded”</td><td>The page was opened from the file system. Serve it over HTTP (section 4) and reload.</td></tr>
+    <tr><td>Console badge stays on <em>starting…</em></td><td>The interpreter is downloading; give it a few seconds. Still stuck: check the internet connection, then use Copy, Colab, or the local helper in section 4.1.</td></tr>
+    <tr><td>“Stopped after 20s”</td><td>The program was still running. Shorten it, or remove an endless loop.</td></tr>
+    <tr><td>PDF, Word or zip preview will not open</td><td>These previews load a library from <code>vendor/</code> and need the page to be served over HTTP. Use <strong>Open</strong> or <strong>Download</strong> meanwhile.</td></tr>
+    <tr><td>Video will not play</td><td>Try the silent version; if both fail the file may be missing from <code>media/</code>. The <code>.mp4</code> files are H.264 and play in every current browser.</td></tr>
+    <tr><td>Slides look wrong on a projector</td><td>Use the <code>.pptx</code> from the Files tab — the in-page player is for study, PowerPoint is for presenting.</td></tr>
+  </table>
+
+  <h2 id="channel">10 · The channel</h2>
+  <p>
+    Every lesson in the package belongs to the same programme taught on
+    <a href="https://www.youtube.com/@AIQuantumSimplified" target="_blank" rel="noopener"><strong>AI &amp; Quantum Simplified</strong></a>
+    on YouTube, run by <strong>Srini Pusuluri</strong> — the instructor whose photo sits in the
+    top-left corner of the portal. The main page carries the channel link and a QR code you can
+    scan to subscribe; both open <code>https://www.youtube.com/@AIQuantumSimplified</code>.
+  </p>
+  <p>
+    If you use the portal in a classroom or share the package, keep that card in place — it is
+    the credit for the work.
+  </p>
+
+  <h2 id="rights">11 · Rights and credits</h2>
+  <p>
+    Course content — lesson titles, slides, lab exercises, narration scripts, workbook — is
+    original material written for this course by Srini Pusuluri, taught on the
+    <a href="https://www.youtube.com/@AIQuantumSimplified" target="_blank" rel="noopener">AI &amp; Quantum Simplified</a> channel.
+  </p>
+  <p>The portal bundles three third-party libraries, unmodified, under their own licences:</p>
+  <table>
+    <tr><th>Library</th><th>Version</th><th>Licence</th><th>Used for</th></tr>
+    <tr><td>pdf.js</td><td>3.11.174</td><td>Apache-2.0</td><td>reading PDFs in the page</td></tr>
+    <tr><td>JSZip</td><td>3.10.1</td><td>MIT or GPLv3</td><td>reading lab zips in the page</td></tr>
+    <tr><td>Pyodide</td><td>0.26.4</td><td>MPL-2.0</td><td>running Python in the page</td></tr>
+  </table>
+  <p>
+    Keep their licence headers in <code>vendor/</code> and this list with the package.
+    Nothing else here is copied from a third party. If you add a picture, font, video or
+    quotation from elsewhere, check that you may publish it before you push.
+  </p>
+
+  <a class="back" href="index.html">← Back to the portal</a>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>PyPath · Product guide · v1.0</span>
+    <span class="spacer"></span>
+    <a href="index.html">Course portal</a>
+  </div>
+</footer>
+
+<script>
+  // same theme behaviour as the portal, remembered across pages
+  const KEY = 'pypath.theme';
+  const apply = (t) => {
+    document.documentElement.dataset.theme = t;
+    const b = document.getElementById('themeBtn');
+    if (b) b.setAttribute('aria-label', t === 'light' ? 'Switch to dark theme' : 'Switch to light theme');
+  };
+  try { apply(localStorage.getItem(KEY) || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')); }
+  catch { apply('dark'); }
+  document.getElementById('themeBtn').addEventListener('click', () => {
+    const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+    apply(next);
+    try { localStorage.setItem(KEY, next); } catch { /* private mode */ }
+  });
+</script>
+</body>
+</html>

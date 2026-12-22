@@ -1,0 +1,15 @@
+# large lecture videos (hosted elsewhere)
+media/
+*.mp4
+*.mov
+# secrets / local config
+.env
+.env.*
+*.pem
+*.key
+.claude/
+# junk
+.DS_Store
+__pycache__/
+*.pyc
+tools/runner.json

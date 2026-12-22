@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PyPath — the full Python series: Basics, Advanced, AI Projects</title>
+<meta name="description" content="A navigation portal for the full Python series: 3 courses, 25 sections, 203 lectures. Slide decks, lab exercises with solutions, an in-page Python console, and a searchable roadmap.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23306998'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='bold' fill='%23ffd43b' text-anchor='middle'%3EPy%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img class="logo logo-img" src="assets/img/srini-avatar.png" alt="Srini Pusuluri" width="38" height="38">
+      <span>PyPath<small>by Srini Pusuluri</small></span>
+    </a>
+    <nav class="header-nav" aria-label="Main">
+      <a href="#roadmap">Roadmap</a>
+      <a href="#curriculum">Curriculum</a>
+      <a href="#resources">Resources</a>
+      <a href="guide.html">Guide</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" aria-label="Switch to light theme" title="Toggle theme" style="margin-left:auto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Course portal · 3 courses · 203 lessons</span>
+        <h1>Learn Python<br><span class="grad">from zero to practice.</span></h1>
+        <p class="lede">
+          Every lesson in one place: watch the video, open the slide deck, then finish the lab.
+          896 minutes of teaching, 600 lab exercises with solutions, all searchable.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" id="startBtn" href="#curriculum">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            Start lesson 1
+          </a>
+          <a class="btn btn-ghost" href="#roadmap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h10M4 12h16M4 18h7"/></svg>
+            See the roadmap
+          </a>
+          <a class="btn btn-ghost" href="guide.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+            Product guide
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statLessons">203</strong><span>lessons</span></div>
+          <div><strong id="statMinutes">896</strong><span>minutes of video</span></div>
+          <div><strong id="statLabs">600</strong><span>lab exercises</span></div>
+          <div><strong id="statDone">0%</strong><span>your progress</span></div>
+        </div>
+      </div>
+
+      <div class="channel-card">
+        <img class="channel-avatar" src="assets/img/srini-avatar.png" alt="Srini Pusuluri">
+        <div class="channel-body">
+          <span class="channel-eyebrow">Instructor</span>
+          <h3>Srini Pusuluri</h3>
+          <p>Enterprise AI architect · 15+ years engineering · the voice and slides behind every lesson.</p>
+          <a class="channel-link" href="https://www.youtube.com/@AIQuantumSimplified" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10 15.5v-7l6 3.5z"/></svg>
+            YouTube · @AIQuantumSimplified
+          </a>
+        </div>
+        <div class="channel-qr">
+          <img src="assets/img/youtube-qr-clean.png" alt="QR code for the AI Quantum Simplified YouTube channel" width="112" height="112">
+          <span>Scan to subscribe</span>
+        </div>
+      </div>
+
+      <div class="terminal" aria-hidden="true">
+        <div class="terminal-bar">
+          <i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i>
+          <span class="t">lesson_01.py — python3</span>
+        </div>
+        <div class="terminal-body" id="termBody">
+          <div class="ln"><span class="cm"># Lesson 1 · Welcome and How to Run Python</span></div>
+          <div class="ln"><span class="kw">name</span> = <span class="st">"learner"</span></div>
+          <div class="ln"><span class="fn">print</span>(<span class="st">f"Hello, {name}!"</span>)</div>
+          <div class="ln out">Hello, learner!</div>
+          <div class="ln"><span class="cm"># 3 courses · 203 lessons · the whole Python path</span></div>
+          <div class="ln"><span class="kw">for</span> lesson <span class="kw">in</span> <span class="fn">range</span>(<span class="nu">1</span>, <span class="nu">28</span>):</div>
+          <div class="ln">    watch(lesson)  <span class="cm"># then the lab</span></div>
+          <div class="ln"><span class="out"># ▸</span> <span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ROADMAP ================= -->
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">The path</span>
+        <h2>Six sections, one clear route</h2>
+        <p>Each section builds on the last. Pick a stop to jump straight to its lessons — the bars show how much of it you have finished.</p>
+      </div>
+      <div class="roadmap reveal" id="roadmapGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= CURRICULUM ================= -->
+  <section id="curriculum">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Curriculum</span>
+        <h2>All 203 lessons</h2>
+        <p>Search by topic or keyword, filter by material type, then open a lesson to watch, download and practise.</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="searchInput" placeholder="Search lessons, topics, code…" autocomplete="off" aria-label="Search lessons">
+          <kbd>/</kbd>
+        </label>
+        <div class="chips" role="group" aria-label="Filter by material">
+          <button class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="video" aria-pressed="false">Video</button>
+          <button class="chip" data-filter="ppt" aria-pressed="false">Slides</button>
+          <button class="chip" data-filter="lab" aria-pressed="false">Labs</button>
+        </div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+
+      <div id="curriculumBody"></div>
+      <div class="empty" id="emptyState" hidden>
+        <strong>No lessons match that search.</strong>
+        Try a different keyword, or clear the filters to see every lesson.
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RESOURCES ================= -->
+  <section id="resources">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Downloads</span>
+        <h2>Course-wide resources</h2>
+        <p>The full series: three courses, 203 lectures, 149 lab exercises. Every lab workbook, every narration script, and every slide deck.</p>
+      </div>
+      <div class="res-grid reveal">
+        <div class="res">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <div class="res-body">
+            <h4>1A · Python Basics</h4>
+            <p>27 lectures · 78 exercises · workbook and narration scripts.</p>
+            <div class="res-actions">
+              <button class="btn btn-primary btn-sm" data-view="files/Python_Basics_Lab_Workbook.pdf" data-title="1A · Python Basics — Lab Workbook (PDF)">Workbook (PDF)</button>
+              <a class="btn btn-ghost btn-sm" href="files/Python_Basics_Lab_Workbook.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg> PDF</a>
+              <a class="btn btn-ghost btn-sm" href="files/Python_Basics_Lab_Workbook.docx" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg> Word</a>
+              <button class="btn btn-ghost btn-sm" data-view="files/Python_Basics_Narration_Scripts.pdf" data-title="1A · Python Basics — Narration Scripts (PDF)">Scripts</button>
+            </div>
+          </div>
+        </div>
+        <div class="res">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <div class="res-body">
+            <h4>1B · Python Advanced</h4>
+            <p>95 lectures · 282 exercises · workbook and narration scripts.</p>
+            <div class="res-actions">
+              <button class="btn btn-primary btn-sm" data-view="files/Python_Advanced_Lab_Workbook.pdf" data-title="1B · Python Advanced — Lab Workbook (PDF)">Workbook (PDF)</button>
+              <a class="btn btn-ghost btn-sm" href="files/Python_Advanced_Lab_Workbook.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg> PDF</a>
+              <a class="btn btn-ghost btn-sm" href="files/Python_Advanced_Lab_Workbook.docx" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg> Word</a>
+              <button class="btn btn-ghost btn-sm" data-view="files/Python_Advanced_Narration_Scripts.pdf" data-title="1B · Python Advanced — Narration Scripts (PDF)">Scripts</button>
+            </div>
+          </div>
+        </div>
+        <div class="res">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <div class="res-body">
+            <h4>1C · Python AI Projects</h4>
+            <p>81 lectures · 240 exercises · workbook and narration scripts.</p>
+            <div class="res-actions">
+              <button class="btn btn-primary btn-sm" data-view="files/AI_Python_Projects_Lab_Workbook.pdf" data-title="1C · Python AI Projects — Lab Workbook (PDF)">Workbook (PDF)</button>
+              <a class="btn btn-ghost btn-sm" href="files/AI_Python_Projects_Lab_Workbook.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg> PDF</a>
+              <a class="btn btn-ghost btn-sm" href="files/AI_Python_Projects_Lab_Workbook.docx" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg> Word</a>
+              <button class="btn btn-ghost btn-sm" data-view="files/AI_Python_Projects_Narration_Scripts.pdf" data-title="1C · Python AI Projects — Narration Scripts (PDF)">Scripts</button>
+            </div>
+          </div>
+        </div>
+        <a class="res" href="#curriculum">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+          <div class="res-body"><h4>Slide decks (.pptx)</h4><p>Open any lesson: play its deck in the page, then Download the .pptx.</p></div>
+        </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>PyPath · Python Basics · Python Advanced · Python AI Projects</span>
+    <span class="spacer"></span>
+    <a href="https://www.youtube.com/@AIQuantumSimplified" target="_blank" rel="noopener">YouTube · @AIQuantumSimplified</a>
+    <a href="guide.html">Product guide</a>
+    <span class="spacer"></span>
+    <span id="footerProgress"></span>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-labelledby="viewerTitle">
+  <div class="viewer-head">
+    <div>
+      <div class="crumbs" id="viewerCrumbs"></div>
+      <h3 id="viewerTitle"></h3>
+    </div>
+    <span class="spacer"></span>
+    <button class="icon-btn" id="viewerPrev" aria-label="Previous lesson" title="Previous lesson">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <button class="icon-btn" id="viewerNext" aria-label="Next lesson" title="Next lesson">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <button class="icon-btn" id="viewerClose" aria-label="Close lesson" title="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="viewer-body">
+    <div class="pane" id="viewerMain"></div>
+    <aside class="pane" id="viewerSide"></aside>
+  </div>
+</dialog>
+
+<dialog class="viewer doc-viewer" id="docViewer" aria-labelledby="docTitle">
+  <div class="viewer-head">
+    <div>
+      <div class="crumbs" id="docKind">Document</div>
+      <h3 id="docTitle">Document</h3>
+    </div>
+    <span class="spacer"></span>
+    <a class="btn btn-ghost btn-sm" id="docNewTab" href="#" target="_blank" rel="noopener" title="Open this file in a new browser tab">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+      Open in new tab
+    </a>
+    <a class="btn btn-primary btn-sm" id="docDownload" href="#" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg>
+      Download
+    </a>
+    <button class="icon-btn" id="docClose" aria-label="Close viewer" title="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="doc-body" id="docBody"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/pdfjs/pdf.min.js"></script>
+<script src="vendor/jszip.min.js"></script>
+<script src="vendor/pyodide/pyodide.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

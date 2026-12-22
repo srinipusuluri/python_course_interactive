@@ -1,0 +1,177 @@
+[
+ {
+  "n": 1,
+  "title": "First Steps",
+  "icon": "01",
+  "course": "1a",
+  "blurb": "Run Python, write comments, print, store values, use operators."
+ },
+ {
+  "n": 2,
+  "title": "Input & Decisions",
+  "icon": "02",
+  "course": "1a",
+  "blurb": "Read what the user types and let the program choose a path."
+ },
+ {
+  "n": 3,
+  "title": "Loops & Control",
+  "icon": "03",
+  "course": "1a",
+  "blurb": "Repeat work, stop early, skip items, count with range()."
+ },
+ {
+  "n": 4,
+  "title": "Functions",
+  "icon": "04",
+  "course": "1a",
+  "blurb": "Write a block once, pass it values, hand a result back."
+ },
+ {
+  "n": 5,
+  "title": "Data Structures",
+  "icon": "05",
+  "course": "1a",
+  "blurb": "Lists, tuples, sets and dictionaries \u2014 groups of data."
+ },
+ {
+  "n": 6,
+  "title": "Strings & Collections",
+  "icon": "06",
+  "course": "1a",
+  "blurb": "Text, slicing, methods and the list comprehension shortcut."
+ },
+ {
+  "n": 7,
+  "title": "Object-Oriented Python",
+  "icon": "01",
+  "course": "1b",
+  "blurb": "Classes, objects, inheritance, methods and encapsulation."
+ },
+ {
+  "n": 8,
+  "title": "Files & Errors",
+  "icon": "02",
+  "course": "1b",
+  "blurb": "Read and write files, and handle what goes wrong with try/except."
+ },
+ {
+  "n": 9,
+  "title": "Imports & Packages",
+  "icon": "03",
+  "course": "1b",
+  "blurb": "Modules, aliases, pip, and organising your own packages."
+ },
+ {
+  "n": 10,
+  "title": "Python Libraries",
+  "icon": "04",
+  "course": "1b",
+  "blurb": "NumPy arrays, pandas DataFrames and matplotlib charts."
+ },
+ {
+  "n": 11,
+  "title": "Beginner Projects",
+  "icon": "05",
+  "course": "1b",
+  "blurb": "Small complete programs that use everything so far."
+ },
+ {
+  "n": 12,
+  "title": "Advanced Functions & Expressions",
+  "icon": "06",
+  "course": "1b",
+  "blurb": "lambda, map, filter, reduce and richer comprehensions."
+ },
+ {
+  "n": 13,
+  "title": "Advanced Strings & Formatting",
+  "icon": "07",
+  "course": "1b",
+  "blurb": "f-strings in depth, alignment, and text handling."
+ },
+ {
+  "n": 14,
+  "title": "Advanced Programming Concepts",
+  "icon": "08",
+  "course": "1b",
+  "blurb": "Iterators, generators, decorators and closures."
+ },
+ {
+  "n": 15,
+  "title": "Advanced Object-Oriented Python",
+  "icon": "09",
+  "course": "1b",
+  "blurb": "Properties, dunder methods, dataclasses and mixins."
+ },
+ {
+  "n": 16,
+  "title": "Advanced Execution & Architecture",
+  "icon": "10",
+  "course": "1b",
+  "blurb": "Context managers, threading, async and structure."
+ },
+ {
+  "n": 17,
+  "title": "Design Patterns",
+  "icon": "11",
+  "course": "1b",
+  "blurb": "The patterns you meet in real Python codebases."
+ },
+ {
+  "n": 18,
+  "title": "Python Projects",
+  "icon": "01",
+  "course": "1c",
+  "blurb": "Ten practical tools, from QR codes to a weather app."
+ },
+ {
+  "n": 19,
+  "title": "Machine Learning Algorithms",
+  "icon": "02",
+  "course": "1c",
+  "blurb": "The classic algorithms, one worked example each."
+ },
+ {
+  "n": 20,
+  "title": "AI Projects",
+  "icon": "03",
+  "course": "1c",
+  "blurb": "Sentiment, image classification, digit recognition."
+ },
+ {
+  "n": 21,
+  "title": "Interview Q&A: Basics",
+  "icon": "04",
+  "course": "1c",
+  "blurb": "The questions asked in a first Python interview."
+ },
+ {
+  "n": 22,
+  "title": "Interview Q&A: Intermediate",
+  "icon": "05",
+  "course": "1c",
+  "blurb": "Deeper questions on data, OOP and libraries."
+ },
+ {
+  "n": 23,
+  "title": "Interview Q&A: Complex",
+  "icon": "06",
+  "course": "1c",
+  "blurb": "Hard questions with worked answers."
+ },
+ {
+  "n": 24,
+  "title": "Interview Q&A: Real Scenarios",
+  "icon": "07",
+  "course": "1c",
+  "blurb": "What you would actually do on the job."
+ },
+ {
+  "n": 25,
+  "title": "Python Best Practices",
+  "icon": "08",
+  "course": "1c",
+  "blurb": "Style, structure, testing and review habits."
+ }
+]

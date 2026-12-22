@@ -1,0 +1,74 @@
+[
+ {
+  "course": "1a",
+  "file": "Python_Basics_Lab_Workbook.pdf",
+  "kind": "Lab Workbook",
+  "label": "Lab Workbook (PDF)"
+ },
+ {
+  "course": "1a",
+  "file": "Python_Basics_Narration_Scripts.pdf",
+  "kind": "Narration Scripts",
+  "label": "Narration Scripts (PDF)"
+ },
+ {
+  "course": "1a",
+  "file": "Python_Basics_Lab_Workbook.docx",
+  "kind": "Lab Workbook",
+  "label": "Lab Workbook (DOCX)"
+ },
+ {
+  "course": "1a",
+  "file": "Python_Basics_Narration_Scripts.docx",
+  "kind": "Narration Scripts",
+  "label": "Narration Scripts (DOCX)"
+ },
+ {
+  "course": "1b",
+  "file": "Python_Advanced_Lab_Workbook.pdf",
+  "kind": "Lab Workbook",
+  "label": "Lab Workbook (PDF)"
+ },
+ {
+  "course": "1b",
+  "file": "Python_Advanced_Narration_Scripts.pdf",
+  "kind": "Narration Scripts",
+  "label": "Narration Scripts (PDF)"
+ },
+ {
+  "course": "1b",
+  "file": "Python_Advanced_Lab_Workbook.docx",
+  "kind": "Lab Workbook",
+  "label": "Lab Workbook (DOCX)"
+ },
+ {
+  "course": "1b",
+  "file": "Python_Advanced_Narration_Scripts.docx",
+  "kind": "Narration Scripts",
+  "label": "Narration Scripts (DOCX)"
+ },
+ {
+  "course": "1c",
+  "file": "AI_Python_Projects_Lab_Workbook.pdf",
+  "kind": "Lab Workbook",
+  "label": "Lab Workbook (PDF)"
+ },
+ {
+  "course": "1c",
+  "file": "AI_Python_Projects_Narration_Scripts.pdf",
+  "kind": "Narration Scripts",
+  "label": "Narration Scripts (PDF)"
+ },
+ {
+  "course": "1c",
+  "file": "AI_Python_Projects_Lab_Workbook.docx",
+  "kind": "Lab Workbook",
+  "label": "Lab Workbook (DOCX)"
+ },
+ {
+  "course": "1c",
+  "file": "AI_Python_Projects_Narration_Scripts.docx",
+  "kind": "Narration Scripts",
+  "label": "Narration Scripts (DOCX)"
+ }
+]
