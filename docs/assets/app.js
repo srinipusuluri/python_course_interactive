@@ -549,6 +549,13 @@ function openLesson(lecNo, courseId) {
     </div>
 
     <div class="tabpanel" data-panel="lab" hidden>
+      ${/* Trial on one lesson */ (l.pptx || '').startsWith('S01_L02_comments') && l.code ? `<div class="asset-list" style="margin-bottom:16px">
+        <a class="asset" href="https://github.com/srinipusuluri/python_course_repo/tree/main/${l.code}" target="_blank" rel="noopener">
+          <span class="ico i-lab">${ICONS.info}</span>
+          <span><strong>Open this lab on GitHub</strong><span>lab sheet, starter and solution</span></span>
+          <span class="dl">${ICONS.play}</span>
+        </a>
+      </div>` : ''}
       ${consoleHTML(l)}
       ${l.lab ? labHTML(l) : '<p class="video-note">This lesson has no lab of its own — use the console above to try the code.</p>'}
     </div>
