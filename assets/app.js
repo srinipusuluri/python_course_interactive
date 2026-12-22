@@ -289,9 +289,35 @@ function openLesson(lecNo, courseId) {
   $('#viewerCrumbs').textContent = `${course ? course.id.toUpperCase() + ' · ' + course.title + ' · ' : ''}Section ${sec.icon} ${sec.title} · Lecture ${pos} of ${inCourse.length}`;
   $('#viewerTitle').textContent = l.title;
 
-  // Trial: lessons whose video is hosted on Google Drive (deck base name -> file ID).
+  // Lessons whose video is hosted on Google Drive (deck base name -> file ID). 1A is complete.
   const DRIVE_VIDEOS = {
     'S01_L01_welcome-and-setup': '1iREmIiUJaRAe2kA437OJ1xR6Aou3w6x0',
+    'S01_L02_comments': '1kNTbf1oXT6KNMF7g5IEfz-9pZm4iz2ky',
+    'S01_L03_the-print-function': '13sJnCK_bhS--klTF9hS-eVZUEDZQbKEf',
+    'S01_L04_variables': '13JISf1XWndqgh8ORjNljJec_k1UMXUyM',
+    'S01_L05_data-types': '1GhcHNWNKuyVpvSUvs28TypEsuh8TcShW',
+    'S01_L06_operators': '1B_yUyxWTJ4lyh_i4QF4LkHJm0hI4Do1j',
+    'S02_L07_getting-input': '1rd2fa4l1tPnDSZMGUlFGHcdl-8yVrXUl',
+    'S02_L08_formatting-output': '10f5kDIAXJxhXBffT8D5UKdd0TNld881X',
+    'S02_L09_if-elif-and-else': '1UFwklUT7Cge2Q7FdwQEzW2d6UfNDuPzy',
+    'S03_L10_the-for-loop': '1OfmgcYWhnMLwLmC3_vibnJOXtE0bW70d',
+    'S03_L11_the-while-loop': '1BESuBYoAmcRpl11cNDm8sLBlaltqW2M7',
+    'S03_L12_stopping-early-with-break': '1kyeSTEtu-HJYBBYOozbFdV8_3_mrpeCB',
+    'S03_L13_skipping-with-continue': '1TguGaXePV1KAd2QItIgLDcqO0CMcsCjU',
+    'S03_L14_the-pass-placeholder': '1prQdIxq2BbS5sQm_33NIK7_4lXlvMRhO',
+    'S03_L15_counting-with-range': '1wgPJAG21OGTyS5nZSKVBd2K25tD9aZqU',
+    'S04_L16_defining-functions': '1rA265hBayw0vK27uT7fiV-NnHP95gmhM',
+    'S04_L17_function-parameters': '1aaJraGFCaQkK8K1o3qn7Swl3NYDkClFa',
+    'S04_L18_return-values': '1a6S3IgHCOUt54oC8fvRIUvXog9auGbaB',
+    'S05_L19_lists': '17cxyeFpnhI2vbeb3iF9mm2c-ye8TQbOD',
+    'S05_L20_tuples': '1OmMttkE_5Ok7YmRhvD2cFy3ZsUn96pRF',
+    'S05_L21_sets': '1tg3krwyfUE4zz4aEHIMfQiDOvo29Y3eO',
+    'S05_L22_dictionaries': '1bbPjWwSHpJcbOCtP5kxnmCXJpkjHh5h2',
+    'S06_L23_strings': '1BHm4KvYcFMEGiDq0hIFl-B9omKNQnSZS',
+    'S06_L24_string-operators': '13rO5sYS6u4CHKzfyKM7ilCFiWRUOfZkv',
+    'S06_L25_string-slicing': '13YTsVnLQ_JrsqNyj3y2QpY-vj68_2mLN',
+    'S06_L26_string-methods': '1sWV1ZsHFsXhYAcBMYqFyEpl7mjD0uf39',
+    'S06_L27_list-comprehensions': '1vE4b2w8jKWs2sxz0EmtJCRZq_Sdwpetp',
   };
   const driveId = DRIVE_VIDEOS[(l.pptx || '').replace(/\.pptx$/, '')];
   const driveHTML = driveId ? `<div class="video-shell">
