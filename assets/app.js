@@ -289,6 +289,14 @@ function openLesson(lecNo, courseId) {
   $('#viewerCrumbs').textContent = `${course ? course.id.toUpperCase() + ' · ' + course.title + ' · ' : ''}Section ${sec.icon} ${sec.title} · Lecture ${pos} of ${inCourse.length}`;
   $('#viewerTitle').textContent = l.title;
 
+  // Trial: lessons whose video is hosted on Google Drive (deck base name -> file ID).
+  const DRIVE_VIDEOS = {
+    'S01_L01_welcome-and-setup': '1iREmIiUJaRAe2kA437OJ1xR6Aou3w6x0',
+  };
+  const driveId = DRIVE_VIDEOS[(l.pptx || '').replace(/\.pptx$/, '')];
+  const driveHTML = driveId ? `<div class="video-shell">
+        <iframe src="https://drive.google.com/file/d/${driveId}/preview" title="${esc(l.title)}" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      </div>` : '';
   const narrated = l.narrated || (l.video ? `${l.video.replace(/\.mp4$/, '')}_voiced_female.mp4` : '');
   const fileBase = (l.pptx || l.video || '').split('/').pop().replace(/\.(pptx|mp4)$/, '');
 
@@ -300,7 +308,7 @@ function openLesson(lecNo, courseId) {
 
   $('#viewerMain').innerHTML = `
     <div class="deck-host" id="deckHost">
-      ${l.video ? `<div class="video-shell">
+      ${driveId ? driveHTML : l.video ? `<div class="video-shell">
         <video id="player" controls autoplay preload="metadata" playsinline>
           <source src="${esc(narrated)}" type="video/mp4">
           <source src="${esc(l.video)}" type="video/mp4">
@@ -395,6 +403,7 @@ function openLesson(lecNo, courseId) {
   $('.viewer-body', dlg).scrollTop = 0;
   history.replaceState(null, '', `#lesson-${l.lec}`);
   bindLessonActions(l);
+  if (driveId) $$('.version-switch, [data-play]', dlg).forEach((el) => { el.style.display = 'none'; });
 
   const idx = inCourse.findIndex((x) => x.lec === l.lec);
   $('#viewerPrev').disabled = idx <= 0;
@@ -421,6 +430,7 @@ function openLesson(lecNo, courseId) {
   $$('.vsw', dlg).forEach((b) => b.addEventListener('click', () => setVersion(b.dataset.version)));
   $$('[data-play]', dlg).forEach((b) => b.addEventListener('click', () => setVersion(b.dataset.play)));
   $$('[data-open-deck]', dlg).forEach((b) => b.addEventListener('click', () => openDeck(l)));
+  if (driveId) return;
   if (!player) { openDeck(l); return; }
   player.addEventListener('volumechange', () => {
     try { localStorage.setItem('pypath.volume', String(player.volume)); } catch { /* private mode */ }
@@ -682,6 +692,7 @@ const closeLesson = () => {
   stopDeck();
   const dlg = $('#viewer');
   if (dlg.open) dlg.close();
+  $$('#deckHost iframe').forEach((f) => f.remove()); // stops Drive playback
   const v = $('#player');
   if (v) { v.pause(); v.removeAttribute('src'); }
   if (location.hash.startsWith('#lesson-')) history.replaceState(null, '', location.pathname + '#curriculum');

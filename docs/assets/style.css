@@ -697,7 +697,8 @@ section { position: relative; }
 }
 .asset-btn .dl { color: var(--accent); }
 .asset-btn .dl svg { width: 15px; height: 15px; }
-.video-shell video { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; }
+.video-shell video,
+.video-shell iframe { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; border: 0; }
 
 .video-note {
   font-size: 0.78rem;
